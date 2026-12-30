@@ -32,7 +32,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "jsdom": "31.3.0",
-    "minimatch": "^11.0.22",
+    "minimatch": "^11.0.25",
     "vite": "8.4.5",
     "vitest": "5.1.2"
   },
@@ -41,7 +41,7 @@
     "react-dom": "19.3.1"
   },
   "overrides": {
-    "minimatch": "^11.0.22",
+    "minimatch": "^11.0.25",
     "rollup": "^4.59.0",
     "flatted": "^3.4.2"
   }
